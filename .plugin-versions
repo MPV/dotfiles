@@ -21,7 +21,7 @@ kubeval              https://github.com/stefansedich/asdf-kubeval.git           
 kustomize            https://github.com/Banno/asdf-kustomize.git a5ecf778e74cbd7d118455c14c2d479d83be88c8
 maven                https://github.com/halcyon/asdf-maven.git 674e23a8e239147ccf835252a41459c72f497c94
 mc                   https://github.com/penpyt/asdf-mc.git                      b0458cf
-mimirtool            https://github.com/asdf-community/asdf-mimirtool 4ddf1bf29a8a63182941c3aad1a98b52bad194e6
+mimirtool            https://github.com/asdf-community/asdf-mimirtool e9eb9c0a92b50db639bf8e57d9bccb51310456c2
 nodejs               https://github.com/asdf-vm/asdf-nodejs.git 779c8dc84b3bdab38c2c80622d315c2c3267f74b
 oc                   https://github.com/bartoszmajsak/asdf-oc.git               037f6d4
 packer               https://github.com/Banno/asdf-hashicorp.git d2557f97752761eecb50f63cd31b64c236d23089
