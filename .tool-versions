@@ -32,7 +32,7 @@ asdf-plugin-manager 1.5.0
 promtool v2.47.0
 mimirtool 2.17.12
 amtool v0.27.0
-clusterctl 1.14.4
+clusterctl 1.15.0
 gcloud system
 maven system
 hadolint 2.16.1
